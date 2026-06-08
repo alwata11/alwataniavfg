@@ -1,0 +1,295 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/png" href="imge/icon.png">
+  <link rel="shortcut icon" type="image/png" href="imge/icon.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>فرناس للطيران | Fernass Airlines</title>
+  <meta name="description" content="فرناس للطيران — بوابتك من بغداد إلى العالم | Fernass Airlines — Your gateway from Baghdad to the world." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <img src="imge/logo.png" alt="Firnas Airlines Logo">
+    </a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html"    data-i18n="nav.home">الرئيسية</a></li>
+        <li><a href="about.html"    data-i18n="nav.about">من نحن</a></li>
+        <li><a href="services.html" data-i18n="nav.business">نموذج الأعمال</a></li>
+        <li><a href="fleet.html"    data-i18n="nav.fleet">الأسطول والشبكة</a></li>
+        <li><a href="our-fleet.html" data-i18n="nav.ourFleet">أسطولنا</a></li>
+        <li><a href="safety.html"   data-i18n="nav.safety">السلامة</a></li>
+        <li><a href="experience.html" data-i18n="nav.experience">تجربة العملاء</a></li>
+        <li><a href="values.html"   data-i18n="nav.values">القيم</a></li>
+        <li><a href="contact.html"  data-i18n="nav.contact">تواصل معنا</a></li>
+      </ul>
+    </nav>
+    <div class="header-controls">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme" type="button">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+      <button class="lang-toggle" data-lang-toggle type="button">EN</button>
+      <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Menu Overlay -->
+<div class="mobile-menu-overlay" id="mobileOverlay"></div>
+
+<!-- Mobile Menu -->
+<nav class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu-header">
+    <a href="index.html" class="logo">
+      <img src="imge/logo.png" alt="Firnas Airlines Logo">
+    </a>
+    <button class="mobile-close" id="mobileClose" aria-label="Close menu">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+  </div>
+  <div class="mobile-menu-controls">
+    <button class="lang-toggle" data-lang-toggle type="button">EN</button>
+    <button class="theme-toggle" aria-label="Toggle theme" type="button">
+      <i class="fa-solid fa-moon"></i>
+    </button>
+  </div>
+  <div class="mobile-nav-links">
+    <a href="index.html"      data-i18n="nav.home">الرئيسية</a>
+    <a href="about.html"      data-i18n="nav.about">من نحن</a>
+    <a href="services.html"   data-i18n="nav.business">نموذج الأعمال</a>
+    <a href="fleet.html"      data-i18n="nav.fleet">الأسطول والشبكة</a>
+    <a href="our-fleet.html"  data-i18n="nav.ourFleet">أسطولنا</a>
+    <a href="safety.html"     data-i18n="nav.safety">السلامة</a>
+    <a href="experience.html" data-i18n="nav.experience">تجربة العملاء</a>
+    <a href="values.html"     data-i18n="nav.values">القيم</a>
+    <a href="contact.html"    data-i18n="nav.contact">تواصل معنا</a>
+  </div>
+</nav>
+
+
+<!-- ════════════════════════════════
+     HERO
+     ════════════════════════════════ -->
+<section class="hero hero-section">
+  
+
+  <div class="hero-content">
+
+    <div class="hero-eyebrow">
+      <i class="fa-solid fa-plane"></i>
+      <span data-i18n="home.badge">الناقل العراقي الجديد</span>
+    </div>
+
+    <h1 data-i18n="home.hero.title">فرناس للطيران.. بوابتك من بغداد إلى العالم</h1>
+
+    <div class="hero-gold-line"></div>
+
+    <p class="section-subtitle" data-i18n="home.hero.subtitle">نربط العراق بالمنطقة وما بعدها برؤية عصرية تضع القيمة والراحة في مقدمة أولوياتها.</p>
+
+    <div class="hero-actions">
+      <a href="contact.html" class="btn-primary">
+        <i class="fa-solid fa-ticket"></i>
+        <span data-i18n="btn.book">احجز رحلتك</span>
+      </a>
+      <a href="about.html" class="btn-outline btn-secondary">
+        <span data-i18n="btn.discover">تعرّف علينا</span>
+        <i class="fa-solid fa-arrow-left ar-inline"></i>
+        <i class="fa-solid fa-arrow-right en-inline"></i>
+      </a>
+    </div>
+
+  </div>
+
+  <div class="scroll-indicator">
+    <span data-i18n="scroll">انزل</span>
+    <i class="fa-solid fa-chevron-down"></i>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ════════════════════════════════
+     INTRO / STORY
+     ════════════════════════════════ -->
+<section>
+  <div class="container">
+    <div class="two-col">
+
+      <div class="reveal">
+        <span class="section-badge">
+          <span data-i18n="home.story.badge">قصتنا</span>
+        </span>
+        <h2 class="section-title" data-i18n="home.story.title">شركة طيران عراقية من نوع جديد</h2>
+        <div class="gold-divider"></div>
+        <p class="section-subtitle" data-i18n="home.intro">فرناس شركة طيران عراقية واعدة، انطلقت من قلب بغداد لتعيد تعريف مفهوم السفر الجوي الإقليمي.</p>
+        <br />
+        <a href="about.html" class="btn-primary" style="display:inline-flex;">
+          <span data-i18n="home.story.btn">اقرأ قصتنا</span>
+          <i class="fa-solid fa-arrow-left ar-inline"></i>
+          <i class="fa-solid fa-arrow-right en-inline"></i>
+        </a>
+      </div>
+
+      <div class="visual-box reveal reveal-delay-2">
+        <img src="imge/about1.avif" alt="Firnas Airlines" class="about-image">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<div class="section-divider"></div>
+
+<!-- ════════════════════════════════
+     WHY CHOOSE
+     ════════════════════════════════ -->
+<section>
+  <div class="container">
+
+    <div class="reveal" style="text-align:inherit;">
+      <span class="section-badge">
+        <span data-i18n="home.why.badge">لماذا فرناس؟</span>
+      </span>
+      <h2 class="section-title" data-i18n="home.why.title">لماذا تختار فرناس للطيران؟</h2>
+    </div>
+
+    <div class="cards-grid">
+
+      <div class="card reveal reveal-delay-1">
+        <div class="card-icon"><i class="fa-solid fa-tag"></i></div>
+        <h3 data-i18n="home.why.fares.title">أسعار تنافسية</h3>
+        <p class="section-subtitle" data-i18n="home.why.fares.text">سفر ذكي بتكاليف مدروسة دون المساومة على الجودة.</p>
+      </div>
+
+      <div class="card reveal reveal-delay-2">
+        <div class="card-icon"><i class="fa-solid fa-clock"></i></div>
+        <h3 data-i18n="home.why.time.title">دقة المواعيد</h3>
+        <p class="section-subtitle" data-i18n="home.why.time.text">نلتزم بوقتك كالتزامنا بسلامتك.</p>
+      </div>
+
+      <div class="card reveal reveal-delay-3">
+        <div class="card-icon"><i class="fa-solid fa-plane-departure"></i></div>
+        <h3 data-i18n="home.why.fleet.title">أسطول حديث</h3>
+        <p class="section-subtitle" data-i18n="home.why.fleet.text">طائرات متطورة توفر لك الراحة وتقلل من الأثر البيئي.</p>
+      </div>
+
+      <div class="card reveal reveal-delay-4">
+        <div class="card-icon"><i class="fa-solid fa-location-dot"></i></div>
+        <h3 data-i18n="home.why.hub.title">مركزنا بغداد</h3>
+        <p class="section-subtitle" data-i18n="home.why.hub.text">موقع استراتيجي يربط الشرق بالغرب.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<div class="section-divider"></div>
+
+
+
+
+
+<div class="section-divider"></div>
+
+<!-- ════════════════════════════════
+     CTA STRIP
+     ════════════════════════════════ -->
+<section style="padding:5rem 2rem;">
+  <div class="container" style="text-align:center;">
+    <div class="reveal">
+      <h2 class="section-title" style="text-align:center;" data-i18n="home.cta.title">جاهز للانطلاق؟</h2>
+      <p class="section-subtitle" style="text-align:center; margin:0 auto 2.5rem; display:block;" data-i18n="home.cta.text">تواصل معنا اليوم لمعرفة المزيد عن رحلاتنا وخططنا المستقبلية.</p>
+      <a href="contact.html" class="btn-primary" style="font-size:1.05rem; padding:1.1rem 3rem;">
+        <i class="fa-solid fa-paper-plane"></i>
+        <span data-i18n="btn.book">احجز رحلتك</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-bg-art"></div>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <img src="imge/logo.png" alt="Firnas Airlines Logo">
+      </div>
+      <p class="section-subtitle" data-i18n="footer.desc">فرناس للطيران شركة طيران عراقية واعدة تنطلق من بغداد نحو شبكة إقليمية ودولية حديثة.</p>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="footer.links">روابط سريعة</h4>
+      <ul>
+        <li><a href="index.html"    data-i18n="nav.home">الرئيسية</a></li>
+        <li><a href="about.html"    data-i18n="footer.about">من نحن</a></li>
+        <li><a href="services.html" data-i18n="footer.business">نموذج الأعمال</a></li>
+        <li><a href="fleet.html"    data-i18n="footer.fleet">الأسطول</a></li>
+        <li><a href="our-fleet.html" data-i18n="footer.ourFleet">أسطولنا</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="footer.company">الشركة</h4>
+      <ul>
+        <li><a href="safety.html"     data-i18n="footer.safety">السلامة</a></li>
+        <li><a href="experience.html" data-i18n="footer.experience">تجربة العملاء</a></li>
+        <li><a href="values.html"     data-i18n="footer.values">القيم</a></li>
+        <li><a href="contact.html"    data-i18n="footer.contact">تواصل معنا</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="footer.info">معلومات</h4>
+      <ul>
+        <li><a href="contact.html" data-i18n="footer.careers">الوظائف</a></li>
+        <li><a href="contact.html" data-i18n="footer.press">الصحافة</a></li>
+        <li><a href="contact.html" data-i18n="footer.legal">الشروط القانونية</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy" data-i18n="footer.copy">© 2026 فرناس للطيران. جميع الحقوق محفوظة.</span>
+    <div class="footer-social">
+      <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="#" aria-label="X / Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+      <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script src="translate.js"></script>
+<script>
+  (function () {
+    var header = document.querySelector('.site-header');
+    if (!header) return;
+
+    function tick() {
+      if (window.scrollY <= 50) {
+        header.classList.add('header-transparent');
+      } else {
+        header.classList.remove('header-transparent');
+      }
+    }
+
+    // Run before first paint to avoid flash of dark header
+    tick();
+    window.addEventListener('scroll', tick, { passive: true });
+  })();
+</script>
+</body>
+</html>

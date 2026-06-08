@@ -1,0 +1,525 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/png" href="imge/icon.png">
+  <link rel="shortcut icon" type="image/png" href="imge/icon.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>أسطولنا | Our Fleet — Fernass Airlines</title>
+  <meta name="description" content="أسطول فرناس للطيران — طائرات حديثة للرحلات الإقليمية والدولية | Firnas Airlines Fleet — modern aircraft for regional and international flights." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <img src="imge/logo.png" alt="Firnas Airlines Logo">
+    </a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html"      data-i18n="nav.home">الرئيسية</a></li>
+        <li><a href="about.html"      data-i18n="nav.about">من نحن</a></li>
+        <li><a href="services.html"   data-i18n="nav.business">نموذج الأعمال</a></li>
+        <li><a href="fleet.html"      data-i18n="nav.fleet">الأسطول والشبكة</a></li>
+        <li><a href="our-fleet.html"  data-i18n="nav.ourFleet">أسطولنا</a></li>
+        <li><a href="safety.html"     data-i18n="nav.safety">السلامة</a></li>
+        <li><a href="experience.html" data-i18n="nav.experience">تجربة العملاء</a></li>
+        <li><a href="values.html"     data-i18n="nav.values">القيم</a></li>
+        <li><a href="contact.html"    data-i18n="nav.contact">تواصل معنا</a></li>
+      </ul>
+    </nav>
+    <div class="header-controls">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme" type="button">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+      <button class="lang-toggle" data-lang-toggle type="button">EN</button>
+      <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Menu Overlay -->
+<div class="mobile-menu-overlay" id="mobileOverlay"></div>
+
+<!-- Mobile Menu -->
+<nav class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu-header">
+    <a href="index.html" class="logo">
+      <img src="imge/logo.png" alt="Firnas Airlines Logo">
+    </a>
+    <button class="mobile-close" id="mobileClose" aria-label="Close menu">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+  </div>
+  <div class="mobile-menu-controls">
+    <button class="lang-toggle" data-lang-toggle type="button">EN</button>
+    <button class="theme-toggle" aria-label="Toggle theme" type="button">
+      <i class="fa-solid fa-moon"></i>
+    </button>
+  </div>
+  <div class="mobile-nav-links">
+    <a href="index.html"      data-i18n="nav.home">الرئيسية</a>
+    <a href="about.html"      data-i18n="nav.about">من نحن</a>
+    <a href="services.html"   data-i18n="nav.business">نموذج الأعمال</a>
+    <a href="fleet.html"      data-i18n="nav.fleet">الأسطول والشبكة</a>
+    <a href="our-fleet.html"  data-i18n="nav.ourFleet">أسطولنا</a>
+    <a href="safety.html"     data-i18n="nav.safety">السلامة</a>
+    <a href="experience.html" data-i18n="nav.experience">تجربة العملاء</a>
+    <a href="values.html"     data-i18n="nav.values">القيم</a>
+    <a href="contact.html"    data-i18n="nav.contact">تواصل معنا</a>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero hero-astu">
+  <div class="page-hero-deco"></div>
+  <div class="container">
+    <span class="section-badge" style="color:var(--gold-light);">
+      <span data-i18n="ourfleet.badge">الأسطول</span>
+    </span>
+    <h1 data-i18n="ourfleet.title">أسطولنا</h1>
+    <div class="gold-divider"></div>
+    <p class="section-subtitle" data-i18n="ourfleet.hero.sub">طائرات حديثة مصممة لتقديم تجربة سفر آمنة ومريحة.</p>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════
+     AIRCRAFT DETAIL — AIRBUS A320
+     ════════════════════════════════ -->
+<section class="aircraft-detail">
+  <div class="container">
+
+    <h2 class="aircraft-title reveal">AIRBUS A320</h2>
+    <div class="aircraft-title-line reveal reveal-delay-1"></div>
+
+    <div class="aircraft-panel reveal reveal-delay-2">
+
+      <!-- Text content column -->
+      <div class="aircraft-content">
+        <h3 data-i18n="acDetail.a320.tagline" class="a">مدى ذكي. راحة فائقة الكفاءة.</h3>
+        <div class="aircraft-small-line"></div>
+        <p data-i18n="acDetail.a320.p1">يمثل إيرباص A320 القلب التشغيلي لشبكة فرناس الإقليمية، إذ يربط بغداد بدول الخليج والشام وعواصم الشرق الأوسط الرئيسية بموثوقية عالية وأناقة لافتة. تتيح محركاته الفائقة الكفاءة تقليل التكاليف التشغيلية مع الحفاظ على الانضباط في المواعيد.</p>
+        <p data-i18n="acDetail.a320.p2">صُممت مقصورة الطائرة لتحقيق أقصى درجات الراحة في رحلات فرناس التي تتراوح بين ساعة ونصف وثلاث ساعات، بمقاعد مريحة ومساحات تخزين علوية سخية وخدمة متميزة على متنها تعكس أسلوب فرناس في رعاية المسافر.</p>
+      </div>
+
+      <!-- Image + thumbnail gallery column -->
+      <div class="aircraft-media">
+        <img class="aircraft-main-img" src="imge/AIRBUS A320/fly.avif" alt="AIRBUS A320 — Firnas Airlines">
+        <div class="aircraft-thumbs">
+          <img src="imge/AIRBUS A320/1.avif" data-gallery="a320" data-index="0" class="gallery-thumb" alt="AIRBUS A320 — View 1">
+          <img src="imge/AIRBUS A320/2.avif" data-gallery="a320" data-index="1" class="gallery-thumb" alt="AIRBUS A320 — View 2">
+        </div>
+      </div>
+
+      <!-- Accordion specifications — spans full width -->
+      <div class="aircraft-accordion">
+
+        <div class="aircraft-accordion-item">
+          <button class="aircraft-accordion-header" type="button">
+            <span data-i18n="accord.dims">أبعاد الطائرة</span>
+            <span class="accordion-plus">+</span>
+          </button>
+          <div class="aircraft-accordion-content">
+            <div class="accordion-body">
+              <div class="ar">
+                <p><strong>الطول الإجمالي:</strong> 37.57 م</p>
+                <p><strong>اتساع الجناحين:</strong> 34.10 م</p>
+                <p><strong>ارتفاع الذيل:</strong> 11.76 م</p>
+              </div>
+              <div class="en">
+                <p><strong>Length Overall:</strong> 37.57 m</p>
+                <p><strong>Wingspan:</strong> 34.10 m</p>
+                <p><strong>Tail Height:</strong> 11.76 m</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="aircraft-accordion-item">
+          <button class="aircraft-accordion-header" type="button">
+            <span data-i18n="accord.tech">المواصفات التقنية</span>
+            <span class="accordion-plus">+</span>
+          </button>
+          <div class="aircraft-accordion-content">
+            <div class="accordion-body">
+              <div class="ar">
+                <p><strong>المحركات:</strong> 2 × IAE V2500</p>
+                <p><strong>الوزن الأقصى عند الإقلاع:</strong> 162,000 رطل</p>
+                <p><strong>سعة الوقود:</strong> 42,210 رطل</p>
+                <p><strong>المدى الأقصى:</strong> 3,600 ميل (5,700 كم)</p>
+                <p><strong>السرعة القصوى:</strong> 454 عقدة (840 كم/س)</p>
+              </div>
+              <div class="en">
+                <p><strong>Engines:</strong> 2 x IAE V2500</p>
+                <p><strong>MTOW:</strong> 162,000 lbs</p>
+                <p><strong>Fuel Capacity:</strong> 42,210 lbs</p>
+                <p><strong>Maximum Range:</strong> 3,600 mile (5,700 km)</p>
+                <p><strong>Maximum Speed:</strong> 454 kt (840 km/hr)</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="aircraft-accordion-item">
+          <button class="aircraft-accordion-header" type="button">
+            <span data-i18n="accord.cabin">تهيئة المقصورة</span>
+            <span class="accordion-plus">+</span>
+          </button>
+          <div class="aircraft-accordion-content">
+            <div class="accordion-body">
+              <div class="ar">
+                <p><strong>الركاب</strong></p>
+                <p>150 (التهيئة المختلطة الاعتيادية)</p>
+                <p>162 (التهيئة المختلطة المكثفة)</p>
+                <p>180 (التهيئة عالية الكثافة)</p>
+              </div>
+              <div class="en">
+                <p><strong>Passengers</strong></p>
+                <p>150 (Typical Mixed Class Configuration)</p>
+                <p>162 (Mixed Class Dense Configuration)</p>
+                <p>180 (High Density Configuration)</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="aircraft-accordion-item">
+          <button class="aircraft-accordion-header" type="button">
+            <span data-i18n="accord.crew">متطلبات الطاقم</span>
+            <span class="accordion-plus">+</span>
+          </button>
+          <div class="aircraft-accordion-content">
+            <div class="accordion-body">
+              <div class="ar">
+                <p><strong>الطيارون:</strong> 2</p>
+                <p><strong>طاقم المقصورة:</strong> 4</p>
+              </div>
+              <div class="en">
+                <p><strong>Pilots:</strong> 2</p>
+                <p><strong>Cabin Crew:</strong> 4</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /.aircraft-accordion -->
+
+    </div><!-- /.aircraft-panel -->
+
+  </div><!-- /.container -->
+</section>
+
+
+<div class="section-divider"></div>
+
+
+<!-- ════════════════════════════════
+     AIRCRAFT DETAIL — AIRBUS A340-500
+     ════════════════════════════════ -->
+<section class="aircraft-detail">
+  <div class="container">
+
+    <h2 class="aircraft-title reveal">AIRBUS A340-500</h2>
+    <div class="aircraft-title-line reveal reveal-delay-1"></div>
+
+    <div class="aircraft-panel reveal reveal-delay-2">
+
+      <!-- Text content column -->
+      <div class="aircraft-content">
+        <h3 data-i18n="acDetail.a340.tagline" class="a">مدى لا نظير له. وصول استثنائي.</h3>
+        <div class="aircraft-small-line"></div>
+        <p data-i18n="acDetail.a340.p1">يُعدّ إيرباص A340-500 بوابة فرناس إلى العالم — طائرة عريضة البدن رباعية المحركات بمدى استثنائي، تحمل مسافرينا مباشرةً من بغداد إلى وجهات في أوروبا وشرق آسيا وما وراءها. بحد أقصى للمدى يتجاوز 16,000 كيلومتر، لا توجد وجهة خارج نطاق طموحاتنا.</p>
+        <p data-i18n="acDetail.a340.p2">تضمن مقصورتها الواسعة المتعددة الدرجات — المصممة بعناية لمتطلبات السفر بعيد المدى — وصول كل راكب منتعشاً ومستعداً. إن موثوقية A340-500 المُثبتة واحتياطي وقودها الاستثنائي يجعلانها الطائرة المثالية لأكثر مسارات فرناس طموحاً وبُعداً.</p>
+      </div>
+
+      <!-- Image + thumbnail gallery column -->
+      <div class="aircraft-media">
+        <img class="aircraft-main-img" src="imge/AIRBUS A340-500/fly.avif" alt="AIRBUS A340-500 — Firnas Airlines">
+        <div class="aircraft-thumbs">
+          <img src="imge/AIRBUS A340-500/1.avif" data-gallery="a340" data-index="0" class="gallery-thumb" alt="AIRBUS A340-500 — View 1">
+          <img src="imge/AIRBUS A340-500/2.avif" data-gallery="a340" data-index="1" class="gallery-thumb" alt="AIRBUS A340-500 — View 2">
+          <img src="imge/AIRBUS A340-500/3.avif" data-gallery="a340" data-index="2" class="gallery-thumb" alt="AIRBUS A340-500 — View 3">
+        </div>
+      </div>
+
+      <!-- Accordion specifications — spans full width -->
+      <div class="aircraft-accordion">
+
+        <div class="aircraft-accordion-item">
+          <button class="aircraft-accordion-header" type="button">
+            <span data-i18n="accord.dims">أبعاد الطائرة</span>
+            <span class="accordion-plus">+</span>
+          </button>
+          <div class="aircraft-accordion-content">
+            <div class="accordion-body">
+              <div class="ar">
+                <p><strong>الطول الإجمالي:</strong> 67.93 م</p>
+                <p><strong>طول المقصورة:</strong> 53.56 م</p>
+                <p><strong>اتساع الجناحين:</strong> 63.45 م</p>
+                <p><strong>ارتفاع الذيل:</strong> 17.53 م</p>
+              </div>
+              <div class="en">
+                <p><strong>Length Overall:</strong> 67.93 m</p>
+                <p><strong>Cabin Length:</strong> 53.56 m</p>
+                <p><strong>Wingspan:</strong> 63.45 m</p>
+                <p><strong>Tail Height:</strong> 17.53 m</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="aircraft-accordion-item">
+          <button class="aircraft-accordion-header" type="button">
+            <span data-i18n="accord.tech">المواصفات التقنية</span>
+            <span class="accordion-plus">+</span>
+          </button>
+          <div class="aircraft-accordion-content">
+            <div class="accordion-body">
+              <div class="ar">
+                <p><strong>المحركات:</strong> 4 × رولز رويس ترينت 500</p>
+                <p><strong>الوزن الأقصى عند الإقلاع:</strong> 380.00 طن</p>
+                <p><strong>الوزن الأقصى عند الهبوط:</strong> 246.00 طن</p>
+                <p><strong>الوزن الأقصى بدون وقود:</strong> 232.00 طن</p>
+                <p><strong>سعة الوقود:</strong> 222,850 لتر</p>
+                <p><strong>المدى الأقصى:</strong> 9,000 ميل (16,670 كم)</p>
+                <p><strong>السرعة القصوى:</strong> ماخ 0.86 (493 عقدة؛ 914 كم/س)</p>
+              </div>
+              <div class="en">
+                <p><strong>Engines:</strong> 4 x Rolls-Royce Trent 500</p>
+                <p><strong>Max Take-Off Weight:</strong> 380.00 tonnes</p>
+                <p><strong>Max Landing Weight:</strong> 246.00 tonnes</p>
+                <p><strong>Max Zero Fuel Weight:</strong> 232.00 tonnes</p>
+                <p><strong>Fuel Capacity:</strong> 222,850 liters</p>
+                <p><strong>Maximum Range:</strong> 9,000 mile (16,670 km)</p>
+                <p><strong>Maximum Speed:</strong> Mach 0.86 (493 kn; 914 km/h)</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="aircraft-accordion-item">
+          <button class="aircraft-accordion-header" type="button">
+            <span data-i18n="accord.cabin">تهيئة المقصورة</span>
+            <span class="accordion-plus">+</span>
+          </button>
+          <div class="aircraft-accordion-content">
+            <div class="accordion-body">
+              <div class="ar">
+                <p><strong>الركاب</strong></p>
+                <p>356 (مقصورة اقتصادية كاملة)</p>
+                <p>يرجى التواصل معنا للاستفسار عن خيارات تهيئة المقصورة الأخرى.</p>
+                <p><strong>الشحن</strong></p>
+                <p>31 – سعة LD3 في الطابق السفلي</p>
+                <p>10 – الحد الأقصى لعدد المنصات في الطابق السفلي</p>
+              </div>
+              <div class="en">
+                <p><strong>Passengers</strong></p>
+                <p>356 – All Economy Cabin</p>
+                <p>Please contact us for further cabin configuration options.</p>
+                <p><strong>Cargo</strong></p>
+                <p>31 – LD3 Capacity Underfloor</p>
+                <p>10 – Max pallet number underfloor</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="aircraft-accordion-item">
+          <button class="aircraft-accordion-header" type="button">
+            <span data-i18n="accord.crew">متطلبات الطاقم</span>
+            <span class="accordion-plus">+</span>
+          </button>
+          <div class="aircraft-accordion-content">
+            <div class="accordion-body">
+              <div class="ar">
+                <p><strong>الطيارون:</strong> 2</p>
+                <p><strong>طاقم المقصورة:</strong> 8</p>
+              </div>
+              <div class="en">
+                <p><strong>Pilots:</strong> 2</p>
+                <p><strong>Cabin Crew:</strong> 8</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /.aircraft-accordion -->
+
+    </div><!-- /.aircraft-panel -->
+
+  </div><!-- /.container -->
+</section>
+
+
+<!-- CTA STRIP -->
+<section style="padding:5rem 2rem; background:var(--bg-section-alt);">
+  <div class="container" style="text-align:center;">
+    <div class="reveal">
+      <h2 class="section-title" style="text-align:center;" data-i18n="home.cta.title">جاهز للانطلاق؟</h2>
+      <p class="section-subtitle" style="text-align:center; margin:0 auto 2.5rem; display:block;" data-i18n="home.cta.text">تواصل معنا اليوم لمعرفة المزيد عن رحلاتنا وخططنا المستقبلية.</p>
+      <a href="contact.html" class="btn-primary" style="font-size:1.05rem; padding:1.1rem 3rem;">
+        <i class="fa-solid fa-paper-plane"></i>
+        <span data-i18n="btn.book">احجز رحلتك</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-bg-art"></div>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <img src="imge/logo.png" alt="Firnas Airlines Logo">
+      </div>
+      <p class="section-subtitle" data-i18n="footer.desc">فرناس للطيران شركة طيران عراقية واعدة تنطلق من بغداد نحو شبكة إقليمية ودولية حديثة.</p>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="footer.links">روابط سريعة</h4>
+      <ul>
+        <li><a href="index.html"     data-i18n="nav.home">الرئيسية</a></li>
+        <li><a href="about.html"     data-i18n="footer.about">من نحن</a></li>
+        <li><a href="services.html"  data-i18n="footer.business">نموذج الأعمال</a></li>
+        <li><a href="fleet.html"     data-i18n="footer.fleet">الأسطول</a></li>
+        <li><a href="our-fleet.html" data-i18n="footer.ourFleet">أسطولنا</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="footer.company">الشركة</h4>
+      <ul>
+        <li><a href="safety.html"     data-i18n="footer.safety">السلامة</a></li>
+        <li><a href="experience.html" data-i18n="footer.experience">تجربة العملاء</a></li>
+        <li><a href="values.html"     data-i18n="footer.values">القيم</a></li>
+        <li><a href="contact.html"    data-i18n="footer.contact">تواصل معنا</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="footer.info">معلومات</h4>
+      <ul>
+        <li><a href="contact.html" data-i18n="footer.careers">الوظائف</a></li>
+        <li><a href="contact.html" data-i18n="footer.press">الصحافة</a></li>
+        <li><a href="contact.html" data-i18n="footer.legal">الشروط القانونية</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy" data-i18n="footer.copy">© 2026 فرناس للطيران. جميع الحقوق محفوظة.</span>
+    <div class="footer-social">
+      <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="#" aria-label="X / Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+      <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+    </div>
+  </div>
+</footer>
+
+<!-- Lightbox -->
+<div class="fleet-lightbox" id="fleetLightbox">
+  <button class="lightbox-close" type="button">
+    <i class="fa-solid fa-xmark"></i>
+  </button>
+  <div class="lightbox-counter" id="lightboxCounter">1 / 2</div>
+  <button class="lightbox-arrow lightbox-prev" type="button">
+    <i class="fa-solid fa-chevron-left"></i>
+  </button>
+  <img id="lightboxImage" src="" alt="Aircraft Gallery">
+  <button class="lightbox-arrow lightbox-next" type="button">
+    <i class="fa-solid fa-chevron-right"></i>
+  </button>
+  <div class="lightbox-caption" id="lightboxCaption"></div>
+</div>
+
+<script src="script.js"></script>
+<script src="translate.js"></script>
+<script>
+  /* ── Accordion ── */
+  document.querySelectorAll(".aircraft-accordion-header").forEach((header) => {
+    header.addEventListener("click", () => {
+      const item = header.closest(".aircraft-accordion-item");
+      item.classList.toggle("active");
+    });
+  });
+
+  /* ── Lightbox ── */
+  const galleries = {
+    a320: [
+      { src: "imge/AIRBUS A320/1.avif", caption: "AIRBUS A320 — Interior View" },
+      { src: "imge/AIRBUS A320/2.avif", caption: "AIRBUS A320 — Exterior View" }
+    ],
+    a340: [
+      { src: "imge/AIRBUS A340-500/1.avif", caption: "AIRBUS A340-500 — View 1" },
+      { src: "imge/AIRBUS A340-500/2.avif", caption: "AIRBUS A340-500 — View 2" },
+      { src: "imge/AIRBUS A340-500/3.avif", caption: "AIRBUS A340-500 — View 3" }
+    ]
+  };
+
+  let currentGallery = [];
+  let currentIndex = 0;
+
+  const lightbox        = document.getElementById("fleetLightbox");
+  const lightboxImage   = document.getElementById("lightboxImage");
+  const lightboxCaption = document.getElementById("lightboxCaption");
+  const lightboxCounter = document.getElementById("lightboxCounter");
+
+  function openLightbox(galleryName, index) {
+    currentGallery = galleries[galleryName];
+    currentIndex   = index;
+    updateLightbox();
+    lightbox.classList.add("active");
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeLightbox() {
+    lightbox.classList.remove("active");
+    document.body.style.overflow = "";
+  }
+
+  function updateLightbox() {
+    const item = currentGallery[currentIndex];
+    lightboxImage.src             = item.src;
+    lightboxCaption.textContent   = item.caption;
+    lightboxCounter.textContent   = `${currentIndex + 1} / ${currentGallery.length}`;
+  }
+
+  function nextImage() {
+    currentIndex = (currentIndex + 1) % currentGallery.length;
+    updateLightbox();
+  }
+
+  function prevImage() {
+    currentIndex = (currentIndex - 1 + currentGallery.length) % currentGallery.length;
+    updateLightbox();
+  }
+
+  document.querySelectorAll(".gallery-thumb").forEach((thumb) => {
+    thumb.addEventListener("click", () => {
+      openLightbox(thumb.dataset.gallery, Number(thumb.dataset.index));
+    });
+  });
+
+  document.querySelector(".lightbox-close").addEventListener("click", closeLightbox);
+  document.querySelector(".lightbox-next").addEventListener("click", nextImage);
+  document.querySelector(".lightbox-prev").addEventListener("click", prevImage);
+
+  lightbox.addEventListener("click", (e) => {
+    if (e.target === lightbox) closeLightbox();
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (!lightbox.classList.contains("active")) return;
+    if (e.key === "Escape")     closeLightbox();
+    if (e.key === "ArrowRight") nextImage();
+    if (e.key === "ArrowLeft")  prevImage();
+  });
+</script>
+</body>
+</html>
